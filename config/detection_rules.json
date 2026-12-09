@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "rules": {
+    "AUTH_FAILED_BURST": {
+      "enabled": true,
+      "threshold": 5,
+      "window_seconds": 60,
+      "severity": "MEDIUM"
+    },
+    "AUTH_MULTIPLE_ACCOUNTS": {
+      "enabled": true,
+      "minimum_attempts": 5,
+      "minimum_unique_usernames": 3,
+      "window_seconds": 60,
+      "severity": "MEDIUM"
+    },
+    "LOGIN_OUTSIDE_EXPECTED_HOURS": {
+      "enabled": false,
+      "expected_start": "08:00",
+      "expected_end": "18:00",
+      "timezone_name": "UTC",
+      "severity": "LOW"
+    },
+    "RESOURCE_USAGE_SUSTAINED": {
+      "enabled": true,
+      "cpu_threshold_percent": 90.0,
+      "memory_threshold_percent": 90.0,
+      "sustained_seconds": 120,
+      "minimum_samples": 3,
+      "max_sample_gap_seconds": 60,
+      "severity": "LOW"
+    },
+    "PROCESS_INDICATOR": {
+      "enabled": false,
+      "process_names": [],
+      "executable_path_prefixes": [],
+      "severity": "LOW"
+    }
+  }
+}
